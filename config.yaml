@@ -1,0 +1,8 @@
+# SentinelAuth configuration
+# Paths are relative to the project root unless absolute
+auth_log: /var/log/auth.log
+database: sentinelauth.db
+
+# Detection thresholds (failed attempts within a 5-minute window)
+bruteforce_thresholds: [3, 10, 25]
+bruteforce_window_minutes: 5

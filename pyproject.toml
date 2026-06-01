@@ -1,0 +1,22 @@
+[project]
+name = "sentinel-auth"
+version = "0.2.0"
+description = "Lightweight authentication monitor and intrusion detection tool for Linux"
+readme = "README.md"
+license = { text = "MIT" }
+authors = []
+requires-python = ">=3.9"
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+sentinel-auth = "sentinel_auth.cli:main"
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sentinel_auth*"]
